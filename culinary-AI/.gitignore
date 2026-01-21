@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+env/
+__pycache__/
+
+# Database files
+chroma_db/
+*.sqlite3
+*.db
+
+# Large data files (optional - see note below)
+data/recipes.csv
+
+# OS files
+.DS_Store
